@@ -1,0 +1,8 @@
+{
+  "name": "Remix: معرض النخبة للأجهزة الكهربائية",
+  "description": "معرض تفاعلي متكامل لبيع الأجهزة الكهربائية المنزلية، مدعوم بمساعد ذكي لاختيار وتقييم الأجهزة المناسبة لبيتك وميزانيتك باستخدام الذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
